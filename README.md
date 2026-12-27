@@ -3,6 +3,8 @@
 **Zdalne radio SDR w przeglądarce: QO-100 z ADALM-Pluto albo nasłuch z RTL-SDR. Jeden program w Go, bez GNU Radio, serwera WWW, PHP i npm.**
 _A remote SDR radio in your browser: QO-100 with an ADALM-Pluto, or listening with an RTL-SDR. A single Go program, no GNU Radio, web server, PHP or npm._
 
+> **Wersja w rozwoju** - zobacz, [czego jeszcze brakuje](#do-zrobienia--to-do). / **Work in progress** - see [what is still missing](#do-zrobienia--to-do).
+
 ![sdrGO](docs/radio.png)
 
 ## Co to jest / What it is
@@ -36,6 +38,28 @@ _A remote SDR radio in your browser: QO-100 with an ADALM-Pluto, or listening wi
 _Zrzuty pochodzą z trybu demo, stacje i łączności są zmyślone. / Screenshots come from the demo mode, the stations and contacts are made up._
 
 **[Wiki](https://github.com/SP0DZ/sdrGO/wiki)**: instalacja, ekrany, poradnik i konfiguracja w czterech językach. / installation, screens, guide and configuration in four languages.
+
+## Do zrobienia / To do
+
+**PL:** To wczesna wersja, a nie skończony program. Podstawy działają, a na liście do zrobienia są:
+
+- [ ] **Wysyłka do QRZ.com i LoTW:** jest, ale czeka na sprawdzenie na prawdziwych kontach. Zacznij od jednej łączności.
+- [ ] **Pobieranie potwierdzeń** z LoTW i QRZ.com.
+- [ ] **Emisje cyfrowe:** współpraca z WSJT-X i WSJT-Z.
+- [ ] **Praca przez przemienniki FM:** odstęp i ton CTCSS przy nadawaniu. Dziś w FM można tylko słuchać.
+- [ ] **Inne satelity i pasma:** nadawanie i wpisy satelitarne w dzienniku są na razie tylko dla QO-100.
+- [ ] **Dodatki dla CW.**
+- [ ] **Napisy na wodospadzie**, dla zabawy.
+
+**EN:** This is an early version, not a finished program. The basics work; still to do:
+
+- [ ] **Upload to QRZ.com and LoTW:** present, but not yet tested with real accounts. Start with one contact.
+- [ ] **Downloading confirmations** from LoTW and QRZ.com.
+- [ ] **Digital modes:** working with WSJT-X and WSJT-Z.
+- [ ] **FM repeaters:** offset and CTCSS tone when transmitting. For now FM is receive only.
+- [ ] **Other satellites and bands:** transmitting and satellite log entries are for QO-100 only for now.
+- [ ] **Extras for CW.**
+- [ ] **Text on the waterfall**, just for fun.
 
 ## Wymagania / Requirements
 
