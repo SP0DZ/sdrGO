@@ -1,0 +1,16 @@
+[Unit]
+Description=RTL-SDR przez TCP dla sdrGO
+
+[Service]
+# Slucha tylko na tym komputerze. Prawa do USB daje regula udev z pakietu rtl-sdr (grupa plugdev).
+User=sdrgo
+SupplementaryGroups=plugdev
+ExecStart=/usr/bin/env rtl_tcp -a 127.0.0.1 -p 1234 -s 1024000
+Restart=always
+RestartSec=5
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+
+[Install]
+WantedBy=multi-user.target

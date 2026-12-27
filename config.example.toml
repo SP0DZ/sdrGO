@@ -1,0 +1,79 @@
+# sdrGO: skopiuj do /etc/sdrgo/config.toml. Czestotliwosci zawsze w Hz.
+
+listen = ":80"
+# listen_https = ":8443"   # potrzebne do mikrofonu, czyli do nadawania
+
+[station]
+call = ""                # znak na tabliczce, np. "SP0ABC"
+town = ""
+grid = ""                # lokator, np. "KO02MF": odleglosci i dziennik
+flag = true              # znak na tle flagi kraju
+
+[radio]
+type = "rtl_tcp"         # rtl_tcp, pluto albo demo
+address = "127.0.0.1:1234" # Pluto: "192.168.2.1:30431"
+rate = 1024000           # szerokosc wycinka: RTL 256000, 1024000, 2048000; Pluto 512000, 1024000, 2048000
+ppm = 0                  # poprawka kwarcu, tylko RTL
+agc = false
+gain = 40.0              # dB
+
+# Nadajnik Pluto (QO-100). Czestotliwosci na skali odbioru; lacze w gore = skala + shift + fix.
+# [tx]
+# enabled = false
+# from = 10489505000
+# to = 10489990000
+# shift = -8089500000
+# fix = 0.0                # zmierzy go przycisk "Zmierz"
+# follow = true            # nadajnik poprawia sie z beaconem, bo ma jeden zegar z odbiornikiem
+# gain = 0.0               # moc na poczatek, 0-89 dB
+# most = 89.0              # najwieksza moc
+# drive = 1                # kompresor mowy, 0-3
+# limit = 180              # najdluzsze nadawanie, s
+# ptt_pin = -1             # GPIO wzmacniacza (przebieg 39 Hz podczas nadawania), -1 = brak
+# band_pin = -1            # GPIO wyboru pasma, stale w stanie 0, -1 = brak
+
+# Wentylator malinki. Bez odczytu temperatury pracuje caly czas.
+# [fan]
+# pin = -1                 # GPIO, stan 1 = pracuje, -1 = brak
+# on = 65.0                # od tylu stopni sie wlacza
+# off = 55.0               # od tylu w dol sie wylacza
+
+[control]
+password = ""            # haslo operatora, co najmniej 8 znakow; puste = nikt sie nie zaloguje
+login = "local"          # local = logowanie tylko z sieci lokalnej, public = takze z internetu
+login_path = ""          # wlasna nazwa strony logowania zamiast /login
+guests = "look"          # look = goscie widza widmo, listen = takze sluchaja
+listeners = 8            # najwiecej polaczen naraz
+
+# Wysylka lacznosci; najwygodniej wpisac to na stronie: Ustawienia, QRZ.com i LoTW.
+# [qrz]
+# key = ""                 # klucz API dziennika na QRZ.com
+# user = ""                # konto QRZ: imie i lokator po wpisaniu znaku
+# password = ""
+# auto = false             # nowe lacznosci wysylaja sie same
+# [hamqth]
+# key = ""                 # darmowy spis stacji, klucz z ustawien konta na hamqth.com
+# [lotw]
+# auto = false             # certyfikat wczytuje sie na stronie, lezy w STATE_DIRECTORY
+
+# Pasma, podpisy i zakresy: takze na stronie, Ustawienia, Pasma (zapis strony usuwa z nich komentarze).
+[[band]]
+name = "2 m"
+from = 144000000
+to = 146000000
+mode = "nfm"             # usb, lsb, cw, am, nfm, wfm
+# center = 145400000     # srodek odbieranego wycinka
+# shift = 0              # odbiornik = skala + shift; QO-100 z LNB 9360 MHz: -9359983268
+# step = 12500           # krok strojenia
+# width = 16000          # szerokosc filtra na poczatek; nfm: 12500 = kanaly co 12,5 kHz, 16000 = co 25 kHz
+# beacon = 10489750000   # srodkowy beacon QO-100: skala sama poprawia sie wedlug niego
+
+[[label]]
+freq = 145500000
+name = "Wywolawcza FM"
+
+[[zone]]
+from = 144150000
+to = 144400000
+color = "blue"           # red, green, blue, yellow, orange, violet
+name = "SSB"

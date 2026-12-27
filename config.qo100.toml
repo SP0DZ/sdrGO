@@ -1,0 +1,88 @@
+# sdrGO dla QO-100 z ADALM-Pluto: skopiuj do /etc/sdrgo/config.toml. Czestotliwosci zawsze w Hz.
+# Wszystkie pola opisuje config.example.toml.
+
+listen = ":80"
+listen_https = ":8443"   # potrzebne do mikrofonu, czyli do nadawania
+
+[station]
+call = ""                # bez znaku nie ma kalibracji nadajnika
+town = ""
+grid = ""
+flag = true
+
+[radio]
+type = "pluto"
+address = "192.168.2.1:30431"
+rate = 512000            # cale waskie pasmo QO-100 ma 500 kHz
+agc = false
+gain = 40.0
+
+# Nadajnik. Wlacz dopiero, gdy odbior dziala i skala zgadza sie z beaconem. Potrzebna jest licencja.
+[tx]
+enabled = false
+from = 10489505000
+to = 10489990000
+shift = -8089500000      # 10489,5 MHz na skali = 2400,0 MHz w gore
+follow = true            # false, gdy Pluto ma zegar z GPSDO
+gain = 0.0
+most = 89.0
+drive = 1
+limit = 180
+ptt_pin = -1
+band_pin = -1
+
+[control]
+password = ""
+login = "local"
+login_path = ""
+guests = "look"
+listeners = 8
+
+[[band]]
+name = "QO-100"
+from = 10489500000
+to = 10490000000
+mode = "usb"
+center = 10489747000
+shift = -9750000000      # minus oscylator LNB: 9750 MHz w typowym konwerterze
+step = 10
+beacon = 10489750000     # skala sama poprawia sie wedlug srodkowego beacona
+
+[[label]]
+freq = 10489500000
+name = "Lower Beacon"
+[[label]]
+freq = 10489750000
+name = "Mid Beacon"
+[[label]]
+freq = 10489860000
+name = "Emergency"
+[[label]]
+freq = 10490000000
+name = "Upper Beacon"
+
+[[zone]]
+from = 10489505000
+to = 10489540000
+color = "green"
+name = "CW"
+[[zone]]
+from = 10489540000
+to = 10489650000
+color = "violet"
+name = "DIGI"
+[[zone]]
+from = 10489650000
+to = 10489745000
+color = "blue"
+name = "SSB"
+[[zone]]
+from = 10489755000
+to = 10489850000
+color = "blue"
+name = "SSB"
+[[zone]]
+from = 10489870000
+to = 10489990000
+color = "orange"
+name = "MIX"

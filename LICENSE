@@ -1,0 +1,39 @@
+sdrGO - Licencja / License
+Copyright (c) 2026 SP0DZ (FM Poland). Wszelkie prawa zastrzezone / All rights reserved.
+
+[PL]
+Ten program (binarka "sdrgo" oraz pliki tej paczki) jest udostepniany
+BEZPLATNIE do uzywania na wlasnej stacji. Autor zachowuje pelne prawa autorskie.
+
+Wolno:
+  - pobrac i uruchomic program na swojej stacji, bez oplat.
+
+Nie wolno, bez pisemnej zgody autora:
+  - rozpowszechniac, odsprzedawac ani udostepniac programu innym osobom;
+  - zmieniac, dekompilowac ani tworzyc wersji pochodnych;
+  - usuwac oznaczen autora.
+
+Program dostarczany "jak jest", bez gwarancji; autor nie odpowiada za szkody.
+Kod zrodlowy nie jest czescia tej licencji i pozostaje zamkniety.
+
+[EN]
+This software (the "sdrgo" binary and the files in this package) is provided
+FREE OF CHARGE for use on your own station. The author retains full copyright.
+
+You may:
+  - download and run the program on your own station, at no cost.
+
+You may not, without the author's written permission:
+  - redistribute, resell or otherwise share the program with others;
+  - modify, decompile or create derivative works;
+  - remove authorship notices.
+
+Provided "as is", without warranty; the author is not liable for any damages.
+The source code is not covered by this license and remains closed.
+
+Kontakt / contact: FM Poland - https://fm-poland.pl
+
+Nadawanie: program potrafi sterowac nadajnikiem radiowym. Za prace nadajnika, licencje
+krotkofalarska i zgodnosc z przepisami odpowiada operator stacji.
+Transmitting: the program can control a radio transmitter. The station operator is responsible
+for its operation, for holding an amateur radio licence and for complying with the law.
