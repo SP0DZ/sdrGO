@@ -65,6 +65,7 @@ _Zrzuty pochodzą z trybu demo, stacje i łączności są zmyślone. / Screensho
 
 - Linux (arm64, armv7, amd64), `systemd`, `curl`. Raspberry Pi Zero i 1 (ARMv6) są za słabe. / Raspberry Pi Zero and 1 (ARMv6) are too slow.
 - RTL-SDR albo ADALM-Pluto przez USB; do QO-100 także konwerter LNB. / RTL-SDR or ADALM-Pluto over USB; for QO-100 also an LNB.
+- Piny GPIO (wzmacniacz, wentylator) są opcjonalne. Wersja 0.34.2 obsługuje je tylko na Raspberry Pi 2-4 z jądrem do 6.1: [tabela zgodności](https://github.com/SP0DZ/sdrGO/wiki/Konfiguracja#zgodność-pinów-gpio). / GPIO pins (amplifier, fan) are optional. Version 0.34.2 supports them only on a Raspberry Pi 2-4 with a kernel up to 6.1: [compatibility table](https://github.com/SP0DZ/sdrGO/wiki/Configuration-EN#gpio-pin-compatibility).
 - Do nadawania: licencja krótkofalarska. / For transmitting: an amateur radio licence.
 
 ## Instalacja / Install
