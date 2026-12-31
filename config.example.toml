@@ -25,12 +25,15 @@ gain = 40.0              # dB
 # shift = -8089500000
 # fix = 0.0                # zmierzy go przycisk "Zmierz"
 # follow = true            # nadajnik poprawia sie z beaconem, bo ma jeden zegar z odbiornikiem
+# lnb_clock = false        # true, gdy Pluto i LNB maja wspolny zegar z GPSDO
 # gain = 0.0               # moc na poczatek, 0-89 dB
 # most = 89.0              # najwieksza moc
 # drive = 1                # kompresor mowy, 0-3
 # limit = 180              # najdluzsze nadawanie, s
 # ptt_pin = -1             # GPIO wzmacniacza (przebieg 39 Hz podczas nadawania), -1 = brak
 # band_pin = -1            # GPIO wyboru pasma, stale w stanie 0, -1 = brak
+
+# Numery pinow to GPIO malinki (0-27), a nie nozki zlacza; zgodnosc plytek opisuje wiki.
 
 # Wentylator malinki. Bez odczytu temperatury pracuje caly czas.
 # [fan]
@@ -55,6 +58,8 @@ listeners = 8            # najwiecej polaczen naraz
 # key = ""                 # darmowy spis stacji, klucz z ustawien konta na hamqth.com
 # [lotw]
 # auto = false             # certyfikat wczytuje sie na stronie, lezy w STATE_DIRECTORY
+# user = ""                # konto na lotw.arrl.org: pobieranie potwierdzen raz na dobe
+# password = ""
 
 # Pasma, podpisy i zakresy: takze na stronie, Ustawienia, Pasma (zapis strony usuwa z nich komentarze).
 [[band]]

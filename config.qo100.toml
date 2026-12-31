@@ -23,7 +23,8 @@ enabled = false
 from = 10489505000
 to = 10489990000
 shift = -8089500000      # 10489,5 MHz na skali = 2400,0 MHz w gore
-follow = true            # false, gdy Pluto ma zegar z GPSDO
+follow = true            # nadajnik poprawia sie z beaconem
+lnb_clock = false        # true, gdy Pluto i LNB maja wspolny zegar z GPSDO
 gain = 0.0
 most = 89.0
 drive = 1
